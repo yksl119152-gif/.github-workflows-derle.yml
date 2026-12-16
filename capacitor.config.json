@@ -1,0 +1,7 @@
+{
+  "appId": "com.dunya.kuresi",
+  "appName": "Dünya Küresi",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#04060d"
+}
